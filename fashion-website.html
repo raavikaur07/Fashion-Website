@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUXE STUDIO — Fashion Boutique</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+  }
+
+  /* Navbar */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 70px;
+    position: sticky;
+    top: 0;
+    background: #0f0f0f;
+    z-index: 10;
+    border-bottom: 1px solid #2a2a2a;
+  }
+
+  nav h1 {
+    font-size: 22px;
+    letter-spacing: 3px;
+    font-weight: 700;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+  }
+
+  nav ul li a:hover { color: #ff4d4d; }
+
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 120px 20px 100px;
+  }
+
+  .hero span {
+    color: #ff4d4d;
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  .hero h2 {
+    font-size: 64px;
+    font-weight: 700;
+    margin: 20px 0;
+    line-height: 1.1;
+  }
+
+  .hero p {
+    color: #999;
+    max-width: 500px;
+    margin: 0 auto 30px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 36px;
+    background: #ff4d4d;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    border-radius: 30px;
+    transition: 0.3s;
+  }
+
+  .btn:hover { background: #fff; color: #0f0f0f; }
+
+  /* Products */
+  .products {
+    padding: 60px 70px 100px;
+  }
+
+  .products h3 {
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #ff4d4d;
+    margin-bottom: 10px;
+  }
+
+  .products h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+  }
+
+  .card:hover { transform: translateY(-8px); }
+
+  .card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .card-info {
+    padding: 16px;
+  }
+
+  .card-info h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .card-info p {
+    color: #ff4d4d;
+    font-size: 13px;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    background: #1a1a1a;
+    text-align: center;
+    padding: 70px 20px;
+  }
+
+  .newsletter h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .newsletter p {
+    color: #999;
+    margin-bottom: 25px;
+    font-size: 14px;
+  }
+
+  .newsletter form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .newsletter input {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 1px solid #333;
+    background: #0f0f0f;
+    color: #fff;
+    width: 260px;
+    font-size: 13px;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+  <nav>
+    <h1>LUXE STUDIO</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Lookbook</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <span>AUTUMN / WINTER 2026</span>
+    <h2>Bold. Refined.<br>Unapologetic.</h2>
+    <p>Contemporary streetwear meets high fashion — pieces designed for those who don't follow trends, they set them.</p>
+    <a href="#" class="btn">SHOP THE DROP</a>
+  </section>
+
+  <section class="products">
+    <h3>NEW ARRIVALS</h3>
+    <h2>This Week's Drop</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://www.instyle.com/thmb/Ptkh1RA6hKsb_WyM73d9UNyHJWw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/101923-elsa-hosk-fall-outerwear-staple-lead-3c4e10d4f17847bc84f4e46d1a09afa9.jpg" alt="jacket">
+        <div class="card-info">
+          <h4>Oversized Bomber</h4>
+          <p>₹4,299</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2UgaxwO5qnG-rhMPyAkolXgDA1CrpJFExRwOITueWQ&s" alt="jeans">
+        <div class="card-info">
+          <h4>Wide-Leg Denim</h4>
+          <p>₹2,899</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/d/5df30cbANVI2DD0323_1.jpg?tr=w-720" alt="hoodie">
+        <div class="card-info">
+          <h4>Dresses</h4>
+          <p>₹1,999</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf8m6lmoBc9h4utZkpkDHCJjJL8SCxCFkaNjN2dnCdAQ&s=10" alt="boots">
+        <div class="card-info">
+          <h4>Chunky Boots</h4>
+          <p>₹5,499</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <h2>Stay in the Loop</h2>
+    <p>Get first access to new drops and exclusive offers.</p>
+    <form onsubmit="return false;">
+      <input type="email" placeholder="Enter your email">
+      <button class="btn" type="submit">JOIN</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2026 LUXE STUDIO. All rights reserved.
+  </footer>
+
+</body>
+</html>
